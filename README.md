@@ -1,6 +1,6 @@
-- nom :
-- prénom :
-- URL Netlify :
+- nom : SCHMITT
+- prénom : Noah
+- URL Netlify : https://super-marigold-37ab41.netlify.app
 
 # Travail
 
